@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"mongodb\\\\|password\\\\|secret\\\\|key\\\\|token\" \"c:/Users/HP/Documents/Projects2026/ChatAPP\" --include=\"*.js\" --include=\"*.ts\" --include=\"*.tsx\" --include=\"*.json\" ! -path \"*/node_modules/*\" ! -path \"*/.next/*\")"
+    ]
+  }
+}
